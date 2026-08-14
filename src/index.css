@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-ink-900 font-sans antialiased;
+  }
+  [lang='am'] {
+    font-family: 'Noto Sans Ethiopic', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-bank-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-bank-600/20 transition-all hover:bg-bank-700 hover:shadow-xl hover:shadow-bank-600/30 hover:-translate-y-0.5 active:translate-y-0;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-6 py-3 text-sm font-semibold text-gold-950 shadow-lg shadow-gold-400/20 transition-all hover:bg-gold-500 hover:shadow-xl hover:shadow-gold-400/30 hover:-translate-y-0.5 active:translate-y-0;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-bank-200 bg-white px-6 py-3 text-sm font-semibold text-bank-700 transition-all hover:border-bank-400 hover:bg-bank-50 hover:-translate-y-0.5 active:translate-y-0;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-ink-600 transition-colors hover:bg-ink-100 hover:text-ink-900;
+  }
+  .card-surface {
+    @apply rounded-2xl border border-ink-100 bg-white shadow-sm transition-all hover:shadow-lg hover:border-bank-200;
+  }
+  .input-field {
+    @apply w-full rounded-xl border border-ink-200 bg-white px-4 py-3 text-sm text-ink-900 placeholder-ink-400 transition-colors focus:border-bank-500 focus:outline-none focus:ring-2 focus:ring-bank-500/20;
+  }
+  .label-field {
+    @apply mb-1.5 block text-sm font-medium text-ink-700;
+  }
+  .section-title {
+    @apply text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl;
+  }
+  .section-subtitle {
+    @apply mt-3 text-base text-ink-500 sm:text-lg;
+  }
+  .nav-link {
+    @apply relative px-3 py-2 text-sm font-medium text-ink-600 transition-colors hover:text-bank-700;
+  }
+  .nav-link-active {
+    @apply text-bank-700;
+  }
+  .glass {
+    @apply bg-white/80 backdrop-blur-md;
+  }
+  .hero-grid {
+    background-image: linear-gradient(to right, rgba(35, 109, 80, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(35, 109, 80, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .gradient-bank {
+    background: linear-gradient(135deg, #1a5640 0%, #236d50 50%, #388866 100%);
+  }
+  .gradient-gold {
+    background: linear-gradient(135deg, #b07d22 0%, #c89a3a 50%, #dcbb6a 100%);
+  }
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #b07d22, #dcbb6a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f6f7f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #bcddcf;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8ec4ac;
+}
